@@ -1,0 +1,24 @@
+---
+const built = new Date().toISOString();
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Hello from Hostcamp</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <span class="mark">Astro</span>
+      <h1>It works.</h1>
+      <p>An <a href="https://astro.build">Astro</a> site built to static files on <code>{built}</code> and served from the EU.</p>
+      <ul>
+        <li>Add pages in <code>src/pages/</code>; <code>about.astro</code> answers <code>/about</code>.</li>
+        <li>Push and Hostcamp builds the site again.</li>
+        <li>Need a server later (forms, a database)? Add an adapter and move the project to a paid plan.</li>
+      </ul>
+    </main>
+  </body>
+</html>
